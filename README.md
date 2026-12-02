@@ -18,7 +18,7 @@ Please don't interact with me if you are a Proshiper/Darkshiper, Basic dni crite
 
 I don't mind ships, but please ask first.
 
-More info in my strawpage and my socials on my guns page, You can add me if you want, no need to ask.
+More info in my strawpage and my socials on my guns page, You can add me if you want, no need to ask. Also sign my atta or send smth on strawpage if you want!!
 
 ⏔⏔⏔ ꒰ λ ꒱ ⏔⏔⏔
 
