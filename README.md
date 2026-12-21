@@ -9,12 +9,12 @@
 
 ≫ *"About that beer i owe ya* ! 
 
-I'm into Half-Life, hlvrai, Total Drama, iots, X-men, OFF, Jschlatt, Postal, Slenderverse, Roblox myths, mcsm and other medias.
+I'm into Half-Life, hlvrai, Total Drama, iots, X-men, OFF, Rick and Morty, Postal, Slenderverse, Roblox myths, mcsm and other medias.
 
 Mainly Afk in game but you can always jst msg me privately, i swear i don't bite.
 
 
-Please don't interact with me if you are a Proshiper/Darkshiper, Basic dni criteria (Racist, Homophobe, Pedos, zoos, etc.), TCC, If you ship Freemance/Valhoun, Rogueneto, Coderra and JohnJane(roblox myths). If you are under 17 avoid to interact with me please.
+Please don't interact with me if you are a Proshiper/Darkshiper, Basic dni criteria (Racist, Homophobe, Pedos, zoos, etc.), TCC, If you ship Freemance/Valhoun, Rogueneto, Coderra, R*ckorty and JohnJane(roblox myths). If you are under 17 avoid interacting with me.
 
 I don't mind ships, but please ask first.
 
