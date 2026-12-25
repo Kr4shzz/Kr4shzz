@@ -14,11 +14,11 @@ I'm into Half-Life, hlvrai, Total Drama, iots, X-men, OFF, Rick and Morty, Posta
 Mainly Afk in game but you can always jst msg me privately, i swear i don't bite.
 
 
-Please don't interact with me if you are a Proshiper/Darkshiper, Basic dni criteria (Racist, Homophobe, Pedos, zoos, etc.), TCC, If you ship Freemance/Valhoun, Rogueneto, Coderra, R*ckorty and JohnJane(roblox myths). If you are under 17 avoid interacting with me.
+Please don't interact with me if you are a Proshiper, Basic dni criteria (Racist, Homophobe, Pedos, zoos, etc.), TCC, If you ship Freemance/Valhoun, Rogueneto, Coderra, R*ckorty and JohnJane(roblox myths). If you are under 17 avoid interacting with me.
 
-I don't mind ships, but please ask first.
+I don't mind ships, but please ask first, And do not flirt with me out of character, is uncomfortable and annoying.
 
-More info in my strawpage and my socials on my guns page, You can add me if you want, no need to ask. Also sign my atta or send smth on strawpage if you want!!
+More info in my strawpage and guns, You can add me on dc if you want, no need to ask. Also sign my atta or send smth on strawpage if you want!!
 
 ⏔⏔⏔ ꒰ λ ꒱ ⏔⏔⏔
 
