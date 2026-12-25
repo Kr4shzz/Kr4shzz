@@ -5,7 +5,7 @@
 
 # \"▄︻デ╦═一── "
 
-✭ **He • Him strictly.** ⚊ _**9TEEN**_  ᵎ!ᵎ *infj* +
+✭ **He • Him strictly.** ⚊ _**9TEEN**_  ᵎ!ᵎ 
 
 ≫ *"About that beer i owe ya* ! 
 
